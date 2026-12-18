@@ -1,6 +1,7 @@
 //Method 2: Suing Recursion + Memoization.
 //Optimized Solution: optmimized Time Complexity.
 //Brute Force Method can't be run and Time Complexity will be O(n^3).
+//Company: Similar questions asked in Google, Amazon, Apple, etc.
 
 class Solution {
     int n;
